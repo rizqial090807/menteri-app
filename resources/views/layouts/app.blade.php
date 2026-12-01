@@ -9,13 +9,27 @@
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 </head>
 <body>
-<nav class="navbar navbar-dark bg-dark mb-4">
+
+<nav class="navbar navbar-expand navbar-dark bg-dark mb-4">
     <div class="container">
-        <a class="navbar-brand" href="{{ url('/') }}">
+
+        <a class="navbar-brand" href="{{ route('landing') }}">
             Data Menteri RI
         </a>
+
+        <div class="navbar-nav">
+            <a class="nav-link" href="{{ route('landing') }}">
+                Beranda
+            </a>
+
+            <a class="nav-link" href="{{ route('menteri.index') }}">
+                Data Menteri
+            </a>
+        </div>
+
     </div>
 </nav>
+
 
 <div class="container">
     @if (session('success'))
